@@ -9,3 +9,9 @@
 *Used react vite for frontend to create survey webapplication.
 
 *used repo in github
+
+Register - http://localhost:5173/register
+![alt text](image.png)
+
+Login - http://localhost:5173/login
+![alt text](image-1.png)
